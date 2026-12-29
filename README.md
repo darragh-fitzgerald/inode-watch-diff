@@ -1,0 +1,1 @@
+Captures inode usage across matched mount paths, compares against the prior snapshot as a unified diff, and caps output to a configurable line limit.
